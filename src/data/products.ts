@@ -99,7 +99,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
-        soldOutSizes: ["XS"],
+        soldOutSizes: ["XS", "M"],
       },
       {
         name: "Black",
@@ -115,6 +115,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
+        soldOutSizes: ["M"],
       },
     ],
     description:
@@ -143,7 +144,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/74C6A167-7C16-4640-A293-13403D0993DF.jpg?v=1791011654",
     ],
     sizes: ["1", "2", "3"],
-    soldOutSizes: ["1"],
+    soldOutSizes: ["1", "2"],
     colors: ["grey"],
     description:
       "A grey knit crewneck with a three-button placket at the shoulder. The smooth knit body is paired with textured ribbed raglan sleeves, finished with ribbed cuffs and hem. Relaxed, slightly cropped fit.",
@@ -346,7 +347,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACKWORKPANT3.jpg",
     ],
     sizes: ["28 R", "30 R", "32 R", "34 R", "36 R", "28 L", "30 L", "32 L", "34 L", "36 L"],
-    soldOutSizes: ["28 L"],
+    soldOutSizes: ["28 L", "34 L"],
     colors: ["black"],
     colorName: "Black",
     colorways: [
