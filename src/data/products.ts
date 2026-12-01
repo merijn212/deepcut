@@ -229,6 +229,20 @@ export const products: Product[] = [
         ],
         soldOutSizes: ["26", "28", "34", "36", "38"],
       },
+      {
+        name: "Black Crash",
+        color: "black",
+        url: "https://nomaintenance.us/products/baggy-japanese-denim-black-crash",
+        images: [
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/LUCASCRASHBAGGYONBODY_a7cf0f2f-89d4-4d36-8024-4ff1b6d0f8dc.jpg",
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/BAGGYDENIM-BLACKCRASHFINALFRONT.jpg",
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/FW26OctoberEcomm_8.jpg",
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/BAGGYDENIM-BLACKCRASHFINALDETAIL.jpg",
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/FW26OctoberEcomm_9.jpg",
+          "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/BAGGYDENIM-BLACKCRASHFINALBACK.jpg",
+        ],
+        soldOutSizes: ["26", "28", "34", "36", "38"],
+      },
     ],
     description:
       "14 oz Japanese selvedge denim in a relaxed, baggy fit with a light stone enzyme wash. Hand-applied paint splatters in black, white and grey give every pair its own surface. Whiskering, honeycombs behind the knees and rectangular back pockets with the signature arcuate stitch. Inspired by vintage workwear.",
@@ -499,6 +513,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill7.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession07393589.jpg",
         ],
+        soldOutSizes: ["XL"],
       },
       {
         name: "Slate Grey Check",
@@ -525,6 +540,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/Ronning_ec2_1923511.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/Ronning_ec2_1892510.jpg",
         ],
+        soldOutSizes: ["XS"],
       },
       {
         name: "Blue Check",
