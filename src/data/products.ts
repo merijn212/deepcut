@@ -499,7 +499,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["XS", "XL"],
+        soldOutSizes: ["XS", "M", "XL"],
       },
       {
         name: "Oat Grid Seersucker",
@@ -513,7 +513,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill7.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession07393589.jpg",
         ],
-        soldOutSizes: ["XL"],
+        soldOutSizes: ["L", "XL"],
       },
       {
         name: "Slate Grey Check",
