@@ -49,7 +49,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
-    soldOutSizes: ["S"],
+    soldOutSizes: ["S", "M"],
     colors: ["grey"],
     colorways: [
       {
@@ -115,7 +115,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
-        soldOutSizes: ["M"],
+        soldOutSizes: ["M", "L"],
       },
     ],
     description:
