@@ -99,7 +99,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
-        soldOutSizes: ["XS", "S", "M"],
+        soldOutSizes: ["XS", "S", "M", "L"],
       },
       {
         name: "Black",
@@ -361,7 +361,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACKWORKPANT3.jpg",
     ],
     sizes: ["28 R", "30 R", "32 R", "34 R", "36 R", "28 L", "30 L", "32 L", "34 L", "36 L"],
-    soldOutSizes: ["28 L", "34 L"],
+    soldOutSizes: ["28 L"],
     colors: ["black"],
     colorName: "Black",
     colorways: [
@@ -379,7 +379,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/RonningEcommSept260107662.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/RonningEcommSept260085640.jpg",
         ],
-        soldOutSizes: ["28 L", "34 L", "36 L"],
+        soldOutSizes: ["28 L", "36 L"],
       },
       {
         name: "Mocha Brown",
@@ -499,7 +499,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["XS", "M", "XL"],
+        soldOutSizes: ["XS", "L", "XL"],
       },
       {
         name: "Oat Grid Seersucker",
@@ -513,7 +513,6 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill7.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession07393589.jpg",
         ],
-        soldOutSizes: ["L", "XL"],
       },
       {
         name: "Slate Grey Check",
@@ -654,6 +653,19 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/RONNINGBLACKFRIDAY09521570.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/RONNINGBLACKFRIDAY09791597.jpg",
         ],
+      },
+      {
+        name: "Black Check Seersucker",
+        color: "black",
+        url: "https://www.ronning.store/products/everyday-shirt-black-check-seersucker",
+        images: [
+          "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACK_CHECK_SHIRT_1.jpg",
+          "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACK_CHECK_SHIRT_2.jpg",
+          "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACK_CHECK_SHIRT_3.jpg",
+          "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACK_CHECK_SHIRT_4.jpg",
+          "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACKCHECKSHIRT5.jpg",
+        ],
+        soldOutSizes: ["XL"],
       },
     ],
     description:
