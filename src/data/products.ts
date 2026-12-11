@@ -21,7 +21,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_10_07d8e08e-b22a-4778-a193-3fdcd4af894f.jpg?v=1791217074",
     ],
     sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"],
-    soldOutSizes: ["XS"],
+    soldOutSizes: ["XS", "3XL"],
     colors: ["light-blue"],
     description:
       "Reaven's signature bootcut in 14 oz denim, 100% cotton and made in Italy. The light \"Paint\" wash is treated and finished by hand, with paint flecks and distressing. Signature carabiner loop, reinforced belt loops, matte silver button and logo rivets, a debossed suede leather label and embroidered back pockets.",
@@ -49,7 +49,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
-    soldOutSizes: ["S", "M"],
+    soldOutSizes: ["XS", "S", "M", "L"],
     colors: ["grey"],
     colorways: [
       {
@@ -63,23 +63,6 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_BJ_1.jpg?v=1791236546",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/IMG_8676_8e9594e8-85a2-4dc4-9f23-291efdb1b195.jpg?v=1791236546",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_BJ_2.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
-        ],
-        soldOutSizes: ["XS", "S", "M", "L"],
-      },
-      {
-        name: "Mocha",
-        color: "brown",
-        url: "https://www.reaven.co/products/reaven-funnel-neck-knit-2",
-        images: [
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/PNG_TURTLE_NECK_KNIT_BROWN_1.png?v=1791223092",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/PNG_TURTLE_NECK_KNIT_BROWN_2.png?v=1791223093",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/IMG_73362.jpg?v=1791236620",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_MR_1.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/IMG_7382.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_MR_2.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_11_84079ccf-18f4-4b17-98e1-53cd6509346f.jpg?v=1791236174",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
@@ -115,7 +98,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
           "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
         ],
-        soldOutSizes: ["XS", "M", "L"],
+        soldOutSizes: ["XS", "S", "M", "L"],
       },
     ],
     description:
@@ -362,7 +345,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACKWORKPANT3.jpg",
     ],
     sizes: ["28 R", "30 R", "32 R", "34 R", "36 R", "28 L", "30 L", "32 L", "34 L", "36 L"],
-    soldOutSizes: ["28 L", "34 L"],
+    soldOutSizes: ["28 L"],
     colors: ["black"],
     colorName: "Black",
     colorways: [
@@ -500,7 +483,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["XS", "M", "L", "XL"],
+        soldOutSizes: ["L", "XL"],
       },
       {
         name: "Oat Grid Seersucker",
