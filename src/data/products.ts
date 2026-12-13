@@ -483,7 +483,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["L", "XL"],
+        soldOutSizes: ["M", "L", "XL"],
       },
       {
         name: "Oat Grid Seersucker",
