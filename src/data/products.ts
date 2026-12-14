@@ -318,7 +318,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0859/1864/6609/files/IMG_7617.jpg",
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
-    soldOutSizes: ["M", "L", "XL"],
+    soldOutSizes: ["L", "XL"],
     colors: ["brown"],
     description:
       "Genuine leather jacket in rich dark brown with a naturally vintage finish. The textured surface feels worn in while still looking refined. Clean front zip, structured collar and minimal seam detailing for a timeless, versatile silhouette.",
