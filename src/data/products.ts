@@ -344,7 +344,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/1649/1143/files/BLACKWORKPANT3.jpg",
     ],
     sizes: ["28 R", "30 R", "32 R", "34 R", "36 R", "28 L", "30 L", "32 L", "34 L", "36 L"],
-    soldOutSizes: ["28 L", "34 L"],
+    soldOutSizes: ["28 L"],
     colors: ["black"],
     colorName: "Black",
     colorways: [
