@@ -210,7 +210,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/BAGGYDENIM-DAKOTABLUEFINALDETAIL2.jpg",
           "https://cdn.shopify.com/s/files/1/0422/9319/9005/files/NoMaintenance20263894_c437112e-4110-4ebf-9abc-f61d7d1f8b27.jpg",
         ],
-        soldOutSizes: ["26", "28", "32", "34", "36", "38"],
+        soldOutSizes: ["26", "28", "36", "38"],
       },
       {
         name: "Black Crash",
@@ -482,7 +482,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["M", "L", "XL"],
+        soldOutSizes: ["XL"],
       },
       {
         name: "Oat Grid Seersucker",
