@@ -84,22 +84,6 @@ export const products: Product[] = [
         ],
         soldOutSizes: ["XS", "S", "M", "L"],
       },
-      {
-        name: "Black",
-        color: "black",
-        url: "https://www.reaven.co/products/reaven-funnel-neck-knit-1",
-        images: [
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/PNG_TURTLE_NECK_KNIT_BLACK_1.png?v=1791223095",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/PNG_TURTLE_NECK_KNIT_BLACK_2.png?v=1791223093",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/IMG_73412.jpg?v=1791236620",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_B_1.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/IMG_8662.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/CLEANUP_KNIT_B_2.jpg?v=1791236546",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_4_12ea33b5-4bcb-4093-bc11-24629c169066.jpg?v=1791236189",
-          "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_5_7f60515b-02b8-41fd-9cb4-1627a680b1ff.jpg?v=1791236189",
-        ],
-        soldOutSizes: ["XS", "S", "M", "L"],
-      },
     ],
     description:
       "A cropped funnel neck jumper in a 5-gauge brushed knit of soft Italian wool. The double-layer neck holds its shape and closes with five signature logo buttons. Regular fit, designed and made in Italy.",
@@ -317,7 +301,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0859/1864/6609/files/IMG_7617.jpg",
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
-    soldOutSizes: ["S", "M", "L", "XL"],
+    soldOutSizes: ["M", "XL"],
     colors: ["brown"],
     description:
       "Genuine leather jacket in rich dark brown with a naturally vintage finish. The textured surface feels worn in while still looking refined. Clean front zip, structured collar and minimal seam detailing for a timeless, versatile silhouette.",
