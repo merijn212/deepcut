@@ -21,7 +21,7 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/0595/2107/3357/files/P_10_07d8e08e-b22a-4778-a193-3fdcd4af894f.jpg?v=1791217074",
     ],
     sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"],
-    soldOutSizes: ["XS", "3XL"],
+    soldOutSizes: ["XS", "L", "3XL"],
     colors: ["light-blue"],
     description:
       "Reaven's signature bootcut in 14 oz denim, 100% cotton and made in Italy. The light \"Paint\" wash is treated and finished by hand, with paint flecks and distressing. Signature carabiner loop, reinforced belt loops, matte silver button and logo rivets, a debossed suede leather label and embroidered back pockets.",
