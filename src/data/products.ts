@@ -523,6 +523,7 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/BLUECHECKSHIRT1.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/BLUECHECKSHIRT2.jpg",
         ],
+        soldOutSizes: ["XS"],
       },
       {
         name: "Pistachio Seersucker",
