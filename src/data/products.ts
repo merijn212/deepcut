@@ -466,7 +466,6 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/GenerativeFill5.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/UntitledSession15654415.jpg",
         ],
-        soldOutSizes: ["XL"],
       },
       {
         name: "Oat Grid Seersucker",
@@ -507,7 +506,6 @@ export const products: Product[] = [
           "https://cdn.shopify.com/s/files/1/1649/1143/files/Ronning_ec2_1923511.jpg",
           "https://cdn.shopify.com/s/files/1/1649/1143/files/Ronning_ec2_1892510.jpg",
         ],
-        soldOutSizes: ["XS"],
       },
       {
         name: "Blue Check",
